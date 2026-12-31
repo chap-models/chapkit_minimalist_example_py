@@ -1,5 +1,5 @@
 # chapkit_minimalist_example_py Dockerfile
-FROM ghcr.io/dhis2-chap/chapkit-py:latest@sha256:84279aef1181d092ce621fb1bf126a55a4e3161cabf3ebf8c0559a10b948fce3
+FROM ghcr.io/dhis2-chap/chapkit-py:latest@sha256:9393a79030f34dd80c91ef2dad5734aaa9b7a1a9c8a40ef4ee485df14985bd9f
 
 # chapkit-py runs as root; matches chapkit-r / chapkit-r-inla.
 USER root
